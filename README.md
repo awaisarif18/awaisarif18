@@ -288,14 +288,7 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 
 [![AI and ML](https://skillicons.dev/icons?i=pytorch,sklearn,opencv,fastapi,postgres,mongodb,prisma&theme=dark)](https://skillicons.dev)
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-6A0DAD?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
+<img src="assets/ai-tools.svg" height="48" alt="LangGraph, LangChain, Hugging Face, spaCy, Chroma, Gemini, Streamlit, Zapier"/>
 
 ### Web & backend
 
@@ -305,10 +298,7 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 
 [![DevOps](https://skillicons.dev/icons?i=docker,githubactions,linux,ubuntu,vercel,git,github,vscode&theme=dark)](https://skillicons.dev)
 
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+<img src="assets/infra-tools.svg" height="48" alt="Podman, Oracle Cloud, Tailscale, Caddy"/>
 
 </div>
 
@@ -397,7 +387,7 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=awaisarif18&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D0D1A&title_color=9B59F5&icon_color=7B2FBE&text_color=C9B8FF&ring_color=6A0DAD"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=awaisarif18&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=9B59F5&icon_color=7B2FBE&text_color=C9B8FF&ring_color=6A0DAD"/>
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=awaisarif18&layout=compact&langs_count=10&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=9B59F5&text_color=C9B8FF"/>
 
