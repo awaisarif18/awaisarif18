@@ -66,6 +66,22 @@ Every project below comes with the number I measured and the limits I found. The
 
 ---
 
+## ◈ Try it live
+
+<div align="center">
+
+[![Pakistan North Travel AI](https://img.shields.io/badge/Pakistan_North_Travel_AI-RAG_Chatbot-6A0DAD?style=for-the-badge&logo=streamlit&logoColor=white)](https://pakistan-north-travel-ai.streamlit.app/)
+[![Survey Theme Analysis](https://img.shields.io/badge/Survey_Theme_Analysis-ML_App-4B0082?style=for-the-badge&logo=streamlit&logoColor=white)](https://thematic-analysis-awais.streamlit.app/)
+[![Clinic Waitlist Automation](https://img.shields.io/badge/Clinic_Waitlist-Zapier_Walkthrough-7B2FBE?style=for-the-badge&logo=zapier&logoColor=white)](https://awaisarif.tech/projects/clinic-waitlist-automation)
+
+[![Resume Forger](https://img.shields.io/badge/Resume_Forger-AI_Resume_Builder-3D1A8C?style=for-the-badge&logo=vercel&logoColor=white)](https://resume-forger.vercel.app)
+[![Distributed AI Image Classifier](https://img.shields.io/badge/AI_Image_Classifier-REST_·_tRPC_·_gRPC-6A0DAD?style=for-the-badge&logo=vercel&logoColor=white)](https://distributed-ai-image-classifier-usi.vercel.app/)
+[![ChronicPainFree.com](https://img.shields.io/badge/ChronicPainFree.com-Client_Site-4B0082?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.chronicpainfree.com/)
+
+</div>
+
+---
+
 ## ◈ What I build
 
 <div align="center">
@@ -358,26 +374,6 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 
 [![Meta Frontend](https://img.shields.io/badge/Meta-Frontend_Professional_Certificate-0668E1?style=for-the-badge&logo=meta&logoColor=white)](https://coursera.org)
 [![Meta Introduction](https://img.shields.io/badge/Meta-Introduction_to_Frontend_Development-0668E1?style=for-the-badge&logo=meta&logoColor=white)](https://coursera.org)
-
-<br/>
-
-### Microsoft
-
-[![Excel](https://img.shields.io/badge/Microsoft-Excel_Essentials-217346?style=flat-square&logo=microsoft-excel&logoColor=white)](https://microsoft.com)
-[![Word](https://img.shields.io/badge/Microsoft-Word_Office_2016-2B579A?style=flat-square&logo=microsoft-word&logoColor=white)](https://microsoft.com)
-
-</div>
-
----
-
-## ◈ Coding profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-awaisarif18-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/awaisarif18)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-awaisarif18-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/user/awaisarif18)
-[![HackerRank](https://img.shields.io/badge/HackerRank-awaisarif18-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://hackerrank.com/awaisarif18)
-[![CodeChef](https://img.shields.io/badge/CodeChef-awaisarif18-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/users/awaisarif18)
 
 </div>
 
