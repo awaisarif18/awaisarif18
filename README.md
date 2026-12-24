@@ -218,7 +218,7 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 ---
 
 <details>
-<summary><strong>⬡ TradeSync Pro: a regulated MT5 copy trading ecosystem with per-account risk</strong></summary>
+<summary><strong>⬡ Mint Trades: a regulated MT5 copy trading ecosystem with per-account risk</strong></summary>
 
 <br/>
 
@@ -228,13 +228,13 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 
 | | |
 |:---|:---|
-| **Stack** | Python · PySide6 desktop clients · NestJS + Socket.IO gateway · SQL Server · Next.js dashboard · MT5 API |
+| **Stack** | Python · PySide6 desktop clients · NestJS + Socket.IO gateway · PostgreSQL · Next.js dashboard · MT5 API |
 | **Latency** | Sub-second signal propagation from provider to copier accounts |
 | **Risk controls** | Fixed or multiplier sizing · equity, loss, position and price-drift limits · broker symbol mapping |
 | **Correctness** | Maps the provider's ticket to the local ticket so a later close hits the right position; trace IDs follow each signal |
 | **Verified** | In a restart smoke test, clients reconnected, registered again and received a new signal |
-| **Status** | Final year project. Live deployment planned; replay of signals missed during downtime is not yet verified |
-| **Links** | [Case study](https://awaisarif.tech/projects/tradesync-pro) · [Repository](https://github.com/awaisarif18/TradeSync_Pro) |
+| **Status** | Final year project, now live. Replay of signals missed during downtime is not yet verified |
+| **Links** | [Live app](https://minttrades.awaisarif.tech/) · [Case study](https://awaisarif.tech/projects/mint-trades) · [Repository](https://github.com/awaisarif18/TradeSync_Pro) |
 
 </div>
 
@@ -356,7 +356,7 @@ The invoice reviewer ships through its own pipeline: GitHub Actions tests and bu
 | **Survey ML** | 80% theme matching and 94% sentiment accuracy on 500 open-ended responses |
 | **Data validation** | 41 validation rules over 7,500 survey rows across 25 products |
 | **Agent efficiency** | Cut an agent's initial prompt by 72.1% while keeping its instructions and SQL safety rules |
-| **Real-time fintech** | TradeSync Pro, a regulated MT5 copy trading ecosystem with sub-second signal propagation |
+| **Real-time fintech** | Mint Trades, a regulated MT5 copy trading ecosystem with sub-second signal propagation |
 | **AI coding agents** | Overnight builds with checkpoints, isolated containers and CI/CD with rollback |
 | **Internal product** | Sole developer of a platform used by 50+ Gigalabs employees; ~60% less related bug surface after moving to Redux Toolkit |
 | **Client delivery** | ChronicPainFree.com delivered end to end, from domain to online booking |
